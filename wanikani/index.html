@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For WaniKani users · 5-Minute Kanji</title>
+<meta name="description" content="Bring your WaniKani kanji progress to 5-Minute Kanji. Study in a fixed daily time, write each kanji by hand, and never face a review pile.">
+<meta property="og:title" content="5-Minute Kanji for WaniKani users">
+<meta property="og:description" content="Bring your WaniKani progress, study in a fixed daily time, no review pile.">
+<meta property="og:image" content="../assets/icon.png">
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="36" height="36">5-Minute Kanji</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="./" aria-current="page">For WaniKani users</a>
+      <a href="../anki/">For Anki users</a>
+      <a href="../support/">Support</a>
+      <a class="nav-cta" href="#join">Join the waitlist</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Keep your WaniKani progress. Lose the review pile.</h1>
+      <p class="lede">Import the kanji you've already learned on WaniKani, then study them in a fixed 5 to 20 minutes a day, writing each one by hand.</p>
+      <form class="waitlist" id="join" data-waitlist method="post" novalidate>
+        <div class="waitlist-row">
+          <input type="email" name="email_address" placeholder="you@example.com" autocomplete="email" required aria-label="Email address">
+          <input type="hidden" name="referrer">
+          <input type="hidden" name="fields[ref]">
+          <button class="btn" type="submit">Join the waitlist</button>
+        </div>
+        <p class="waitlist-note">One email when the app launches in January, plus the occasional update. No spam.</p>
+        <p class="waitlist-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="import">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="import">How the import works</h2>
+        <p>It takes about a minute, and your WaniKani account isn't changed.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <div>
+            <h3>Make a read-only token</h3>
+            <p>On wanikani.com, open Settings, then API Tokens, and generate a token. Leave every write permission off.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Paste it into the app</h3>
+            <p>In 5-Minute Kanji, go to Import progress and choose WaniKani. The app reads your kanji assignments straight from WaniKani's API.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Check what will come across</h3>
+            <p>You see which kanji matched before anything is saved. Each one keeps its review history, so well-known kanji stay spaced far apart and shaky ones come back sooner.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Carry on studying</h3>
+            <p>Your daily time budget takes it from there. No relearning 一 through 人 before you reach anything new.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="details">
+    <div class="wrap two-col">
+      <div>
+        <h3 id="details">What comes across</h3>
+        <ul>
+          <li>Every WaniKani kanji that's also in the 5-Minute Kanji curriculum of 2,220 JLPT kanji.</li>
+          <li>Its review progress, used to set when you'll next see it.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What doesn't</h3>
+        <ul>
+          <li>Radicals and vocabulary. 5-Minute Kanji teaches individual kanji only.</li>
+          <li>Your token. It's sent only to WaniKani, used for this one import, and never saved or sent to us.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="compare">How it compares</h2>
+        <p>WaniKani is a great course. 5-Minute Kanji is built for a different constraint: the time you have each day.</p>
+      </div>
+      <div class="compare-wrap">
+        <table class="compare">
+          <thead><tr><th scope="col"></th><th scope="col">WaniKani</th><th scope="col">5-Minute Kanji</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Daily workload</th><td>Every review that's due, plus lessons</td><td>A fixed time you choose, from 5 to 20 minutes</td></tr>
+            <tr><th scope="row">After missing days</th><td>Due reviews pile up until you clear them</td><td>Same session length; the most valuable reviews go first</td></tr>
+            <tr><th scope="row">How you answer</th><td>Type the meaning and reading</td><td>Draw the kanji from memory</td></tr>
+            <tr><th scope="row">Progression</th><td>Level by level, radicals before kanji before vocabulary</td><td>Start at your level with a placement test, skip what you know</td></tr>
+            <tr><th scope="row">What you study</th><td>Radicals, about 2,000 kanji and 6,000 vocabulary words</td><td>2,220 kanji, each with readings and common words</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="fair">
+    <div class="wrap two-col">
+      <div>
+        <h3 id="fair">Where WaniKani does more</h3>
+        <ul>
+          <li>Full mnemonic explanations for readings as well as meanings.</li>
+          <li>Thousands of vocabulary words taught alongside the kanji.</li>
+          <li>A long-proven progression and a large community.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Who 5-Minute Kanji suits</h3>
+        <ul>
+          <li>You've fallen behind on WaniKani reviews and keep putting off the pile.</li>
+          <li>You want to write kanji, not only recognise them.</li>
+          <li>You'd rather study a little every day than catch up in long sessions.</li>
+        </ul>
+        <p style="margin-top:1rem">Using both is fine too. Plenty of people keep WaniKani for vocabulary and use 5-Minute Kanji for writing.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="../support/">Support</a>
+      <a href="../legal/privacy.html">Privacy</a>
+      <a href="../legal/terms.html">Terms</a>
+      <a href="mailto:blinklabsapps@gmail.com">blinklabsapps@gmail.com</a>
+    </nav>
+    <p>© <span data-year>2026</span> Blink Labs Apps. Not affiliated with WaniKani or Tofugu.</p>
+  </div>
+</footer>
+
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
