@@ -28,6 +28,11 @@ URL is also sent as `referrer`.
 After someone confirms, Kit should redirect to `/confirmed/` (form settings →
 Incentive → redirect to an external page). That page is set to `noindex`.
 
+## Updating CSS or JS
+
+Phones cache `assets/site.css` and `assets/site.js`. After changing either, bump the
+`?v=` number on their links in every `index.html` so visitors get the new copy.
+
 ## Custom domain
 
 Add a `CNAME` file containing the domain (for example `5minutekanji.com`) and set
