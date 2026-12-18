@@ -128,7 +128,7 @@ function animate(strokes) {
     path.getAnimations().forEach((a) => a.cancel());
     path.style.strokeDasharray = len;
     path.style.strokeDashoffset = len;
-    if (num) num.style.opacity = 0;
+    if (num) { num.getAnimations().forEach((a) => a.cancel()); num.style.opacity = 0; }
   });
   let t = 250;
   strokes.forEach(({ path, num }) => {
