@@ -338,11 +338,6 @@ p:last-child { margin-bottom: 0; }
 .levels b { display: block; font-size: 1.05rem; }
 .levels small { font-size: 0.82rem; opacity: 0.85; white-space: nowrap; }
 .levels-axis { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--muted); margin-bottom: 2.5rem; }
-@media (max-width: 640px) {
-  .levels { flex-direction: column; }
-  .levels div { flex: none !important; }
-  .levels-axis { display: none; }
-}
 
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); }
 .facts h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
@@ -490,3 +485,115 @@ p:last-child { margin-bottom: 0; }
 .page-hero .lede-list { font-size: 1.15rem; margin: 0 0 2rem; }
 .page-hero .lede-list li::before { background: var(--indigo); }
 .page-hero .contact-card { margin-top: 0.5rem; }
+
+/* ---------- Balanced headings everywhere ---------- */
+h1, h2, h3, .kicker { text-wrap: balance; }
+.two-col .ticks { padding-left: 0; }
+
+/* ---------- Phones ---------- */
+@media (max-width: 640px) {
+  body { font-size: 1rem; }
+  .wrap { width: min(100% - 2rem, var(--wrap)); }
+
+  .site-header { padding: 0.9rem 0; }
+  .brand { font-size: 1rem; gap: 0.5rem; }
+  .brand img { width: 32px; height: 32px; }
+  .site-nav .nav-cta { padding: 0.45rem 0.85rem; font-size: 0.875rem; }
+
+  /* Hero: headline, bullets, form, then a compact study card */
+  .hero { padding: 1.5rem 0 2.5rem; }
+  .hero .wrap { gap: 2.25rem; }
+  .hero h1 { font-size: 2.35rem; margin-bottom: 1.1rem; }
+  .hero .ticks { font-size: 1.02rem; margin-bottom: 1.5rem; gap: 0.4rem; }
+  .study { padding: 1rem 1.1rem 1.2rem; border-radius: 22px; max-width: none; }
+  .study .pad { width: 11.5rem; margin-top: 0.5rem; }
+  .study .meaning { font-size: 1.3rem; }
+  .study dl { display: grid; grid-template-columns: auto 1fr; gap: 0.15rem 1rem; align-items: baseline; margin-top: 0.75rem; }
+  .study dd { margin: 0; }
+  .mnemonic { margin-top: 0.75rem; font-size: 0.9rem; }
+
+  /* Tighter vertical rhythm */
+  .section { padding: 2.75rem 0; }
+  .section-head { margin-bottom: 1.5rem; }
+  .section-head h2 { font-size: 1.7rem; margin-bottom: 0.5rem; }
+  .section-head p { font-size: 1.02rem; }
+  .reason { padding: 1.75rem 0; gap: 1.25rem; }
+  .reason:first-of-type { padding-top: 0.5rem; }
+  .reason h3 { font-size: 1.3rem; margin-bottom: 0.4rem; }
+  .reason .kicker { font-size: 1.02rem; margin-bottom: 0.75rem; }
+  .ticks { gap: 0.4rem; }
+  .panel { padding: 1.1rem; border-radius: 18px; }
+
+  /* Time budget panel */
+  .seg { display: flex; width: 100%; }
+  .seg button { flex: 1; padding: 0.45rem 0; }
+  .budget-head { margin-top: 1rem; }
+  .budget-head .total { font-size: 1.35rem; }
+  .rows small { display: none; }
+
+  /* Backlog grid: slightly smaller squares */
+  .queue { grid-template-columns: repeat(auto-fill, minmax(10px, 1fr)); gap: 4px; }
+  .queue-legend { font-size: 0.85rem; gap: 0.3rem 1rem; }
+
+  /* Recognition vs writing */
+  .write-demo { gap: 0.75rem; }
+  .choice-list { aspect-ratio: 1; padding: 0.6rem; gap: 0.3rem; align-content: center; }
+  .choice-list .q { font-size: 1.7rem; margin-bottom: 0; }
+  .choice-list span { font-size: 0.78rem; padding: 0.15rem 0.5rem; border-radius: 7px; }
+  .write-demo figcaption { font-size: 0.82rem; }
+
+  /* JLPT levels: one row of equal tiles */
+  .levels { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+  .levels div { padding: 0.55rem 0.4rem; text-align: center; border-radius: 8px; }
+  .levels b { font-size: 0.95rem; }
+  .levels small { font-size: 0.78rem; }
+  .levels-axis { display: block; margin-bottom: 1.75rem; }
+  .levels-axis span:last-child { display: none; }
+  .facts { gap: 1rem; }
+  .facts h3 { margin-bottom: 0.15rem; }
+
+  /* Pricing and FAQ */
+  .price { padding: 1rem 0.25rem; }
+  .price .amt { font-size: 1.3rem; }
+  .faq summary { font-size: 1rem; padding: 1rem 0; }
+
+  /* Closing band: kanji beside the heading */
+  .closing { padding: 2.75rem 0; }
+  .closing .wrap { grid-template-columns: auto 1fr; gap: 0.25rem 1rem; }
+  .closing .big-kanji { font-size: 4.5rem; grid-row: span 1; align-self: center; }
+  .closing .wrap > div:last-child { display: contents; }
+  .closing h2 { align-self: center; font-size: 1.5rem; margin: 0; }
+  .closing p, .closing form { grid-column: 1 / -1; }
+  .closing p { margin: 0.75rem 0 1.25rem; }
+
+  .site-footer { padding: 2rem 0 2.5rem; }
+  .site-footer nav { gap: 0.75rem 1.25rem; }
+
+  /* Inner pages */
+  .page-hero { padding: 1.75rem 0 2.5rem; }
+  .page-hero h1 { font-size: 2.1rem; }
+  .page-hero .lede-list { font-size: 1.02rem; margin-bottom: 1.5rem; }
+  .steps { gap: 1rem; }
+  .steps li { grid-template-columns: 2rem 1fr; gap: 0.85rem; }
+  .steps li::before { width: 2rem; height: 2rem; font-size: 0.9rem; }
+  .steps h3 { margin-top: 0.15rem; }
+  .two-col { gap: 1.75rem; }
+  .contact-card .btn { width: 100%; font-size: 0.95rem; }
+  .section-tight { padding: 2rem 0; }
+
+  /* Comparison tables become stacked rows */
+  .compare-wrap { padding: 0 1rem; overflow: visible; }
+  .compare thead { display: none; }
+  .compare, .compare tbody, .compare tr, .compare th, .compare td { display: block; width: 100%; }
+  .compare tr { padding: 0.9rem 0; border-bottom: 1px solid var(--hairline); }
+  .compare-wrap tr:last-child { border-bottom: 0; }
+  .compare tbody th { width: auto; padding: 0 0 0.4rem; border: 0; font-size: 1rem; }
+  .compare td { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.75rem; padding: 0.15rem 0; border: 0; font-size: 0.95rem; }
+  .compare td::before { content: attr(data-label); color: var(--muted); font-size: 0.85rem; font-weight: 700; }
+
+  /* Confirmed page */
+  .confirmed { padding: 1.75rem 0 2.5rem; }
+  .confirmed .wrap { gap: 1.25rem; }
+  .stamp { width: 7.5rem; }
+  .next .btn { flex: 1 1 100%; }
+}
