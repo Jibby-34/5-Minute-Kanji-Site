@@ -471,10 +471,11 @@ p:last-child { margin-bottom: 0; }
 /* ---------- Short-line lists (replace paragraphs) ---------- */
 
 .ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.55rem; }
-.ticks li { display: grid; grid-template-columns: 0.7rem 1fr; gap: 0.75rem; align-items: baseline; }
+.ticks li { position: relative; padding-left: 1.45rem; }
 .ticks li::before {
-  content: ""; width: 0.55rem; height: 0.55rem; border-radius: 2px;
-  background: var(--indigo-soft); transform: translateY(-0.05em);
+  content: ""; position: absolute; left: 0; top: calc(0.8em - 0.275rem);
+  width: 0.55rem; height: 0.55rem; border-radius: 2px;
+  background: var(--indigo-soft);
 }
 .ticks b { color: var(--ink); font-weight: 700; }
 .reason .kicker { font-size: 1.15rem; color: var(--ink); font-weight: 600; margin-bottom: 1rem; }
