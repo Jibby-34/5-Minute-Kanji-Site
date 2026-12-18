@@ -6,7 +6,7 @@
 <title>5-Minute Kanji: learn to write kanji in 5 to 20 minutes a day</title>
 <meta name="description" content="A kanji app for busy learners. Pick a daily time from 5 to 20 minutes, write each kanji by hand, and never face a pile of overdue reviews. Import from WaniKani or Anki. Coming January 2027.">
 <meta property="og:title" content="5-Minute Kanji">
-<meta property="og:description" content="Learn kanji. Keep your progress. Stay consistent. All in five minutes a day.">
+<meta property="og:description" content="Learn kanji. Keep your progress. All according to your time.">
 <meta property="og:image" content="assets/icon.png">
 <meta name="theme-color" content="#f4efe6">
 <link rel="icon" href="assets/icon.png">
@@ -39,10 +39,13 @@
         <h1>
           <span>Learn kanji.</span>
           <span>Keep your progress.</span>
-          <span>Stay consistent.</span>
-          <span>All in five minutes a&nbsp;day.</span>
+          <span>All according to your time.</span>
         </h1>
-        <p class="lede">For Japanese learners with busy days. Pick a daily time from 5 to 20 minutes, write each kanji by hand, and come back after a missed week without a mountain of reviews.</p>
+        <ul class="ticks">
+          <li>5 to 20 minutes a day, your choice</li>
+          <li>Write every kanji by hand</li>
+          <li>No review pile after a missed week</li>
+        </ul>
 
         <form class="waitlist" id="join" data-waitlist method="post" novalidate>
           <div class="waitlist-row">
@@ -51,7 +54,7 @@
             <input type="hidden" name="fields[ref]">
             <button class="btn" type="submit">Join the waitlist</button>
           </div>
-          <p class="waitlist-note">One email when the app launches in January, plus the occasional update. No spam.</p>
+          <p class="waitlist-note">Launching January 2027. One email at launch, no spam.</p>
           <p class="waitlist-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -76,16 +79,15 @@
 
   <section class="section" aria-labelledby="why">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="why">Built for the time you actually have</h2>
-        <p>Most kanji apps show you every card that happens to be due. 5-Minute Kanji decides which reviews are worth your minutes today.</p>
-      </div>
-
       <div class="reason">
         <div>
-          <h3>It fits a fixed daily time</h3>
-          <p>Choose 5, 10, 15 or 20 minutes. The app fills that time with the reviews you're most likely to forget, kanji that have waited longest, and a few new ones.</p>
-          <p>New and recently forgotten kanji are protected, so older reviews never crowd out what you're still learning.</p>
+          <h3>Fits a fixed daily time</h3>
+          <p class="kicker">Pick 5, 10, 15 or 20 minutes.</p>
+          <ul class="ticks">
+            <li>Kanji you're about to forget come first</li>
+            <li>New kanji always get a slot</li>
+            <li>Whatever doesn't fit waits for tomorrow</li>
+          </ul>
         </div>
         <div class="panel" data-budget>
           <div class="seg" role="group" aria-label="Daily study time">
@@ -107,9 +109,13 @@
 
       <div class="reason">
         <div>
-          <h3>Missing a few days doesn't set you back</h3>
-          <p>In a typical flashcard app, a week away means hundreds of overdue cards before you can learn anything new.</p>
-          <p>Here, today's session is still the length you chose. The app picks the most valuable reviews from the backlog and spreads the rest out, so you pick up where you are.</p>
+          <h3>No pile after a missed week</h3>
+          <p class="kicker">Your session stays the same length.</p>
+          <ul class="ticks">
+            <li>The most useful reviews are picked from the backlog</li>
+            <li>The rest are spread over the next few days</li>
+            <li>You keep learning new kanji the same day</li>
+          </ul>
         </div>
         <div class="panel">
           <div class="panel-title">Back after a week away <small>10 min session</small></div>
@@ -124,9 +130,13 @@
 
       <div class="reason">
         <div>
-          <h3>You write the kanji, not just recognise it</h3>
-          <p>Each review asks you to draw the character from memory. Reproducing a kanji stroke by stroke sticks far better than picking its meaning from a list.</p>
-          <p>Every kanji comes with a short keyword, a mnemonic, on'yomi and kun'yomi readings, and three common words that use it.</p>
+          <h3>Write it, don't just spot it</h3>
+          <p class="kicker">Every review: draw the kanji from memory.</p>
+          <ul class="ticks">
+            <li>A one-word keyword and a mnemonic</li>
+            <li>On'yomi and kun'yomi readings</li>
+            <li>Three common words that use it</li>
+          </ul>
         </div>
         <div class="panel write-demo">
           <figure>
@@ -149,7 +159,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="bring">Bring your progress with you</h2>
-        <p>Already studying? Import your history and matching kanji keep their review schedule. You carry on from where you are, not from 一.</p>
+        <p>Import your history and pick up where you are, not from 一.</p>
       </div>
       <div class="import-grid">
         <a class="source" href="wanikani/">
@@ -170,7 +180,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="curriculum">2,220 kanji, already in order</h2>
-        <p>Every kanji on the JLPT lists from N5 to N1, sequenced by level, frequency and difficulty. No decks to find or build.</p>
+        <p>Every JLPT kanji, N5 to N1. No decks to find or build.</p>
       </div>
       <div class="levels" role="img" aria-label="Kanji per JLPT level: N5 80, N4 167, N3 370, N2 368, N1 1,235">
         <div style="flex:80"><b>N5</b><small>80</small></div>
@@ -184,15 +194,15 @@
       <div class="facts">
         <div>
           <h3>Start at your level</h3>
-          <p>A short placement test finds what you already know, so you don't relearn 日 and 本.</p>
+          <p>A quick placement test. No relearning 日 and 本.</p>
         </div>
         <div>
           <h3>Skip what you know</h3>
-          <p>Mark any kanji as known straight from its lesson and it moves out of your way.</p>
+          <p>Mark any kanji as known in one tap.</p>
         </div>
         <div>
-          <h3>Just enough on each card</h3>
-          <p>Keyword, mnemonic, component hints, readings and common words. Nothing to configure.</p>
+          <h3>Nothing to set up</h3>
+          <p>Mnemonics, readings and words are built in.</p>
         </div>
       </div>
     </div>
@@ -202,17 +212,17 @@
     <div class="wrap price-layout">
       <div class="section-head">
         <h2 id="pricing">Pricing</h2>
-        <p>Try the method on your first 40 kanji for free. If it works for you, unlock the full curriculum by the month or once for good.</p>
-        <p class="fine">Prices in US dollars. Your store shows the price in your local currency.</p>
+        <p>Try 40 kanji free. Then pay monthly or once.</p>
+        <p class="fine">US prices. Your store shows your local currency.</p>
       </div>
       <div class="panel prices">
         <div class="price is-free">
           <h3>First 40 kanji</h3><div class="amt">Free</div>
-          <p>Writing practice, mnemonics, imports and the daily time budget included.</p>
+          <p>Every feature included.</p>
         </div>
         <div class="price">
           <h3>Monthly</h3><div class="amt">$6.99 <small>/ month</small></div>
-          <p>All 2,220 kanji while subscribed. Cancel any time in your store account.</p>
+          <p>All 2,220 kanji. Cancel any time.</p>
         </div>
         <div class="price">
           <h3>Lifetime</h3><div class="amt">$59.99 <small>once</small></div>
@@ -228,26 +238,36 @@
       <div class="faq">
         <details>
           <summary>Which phones does it run on?</summary>
-          <div class="answer"><p>iPhone and Android. Your progress lives on your device, so there's no account to create.</p></div>
+          <div class="answer"><p>iPhone and Android. No account needed.</p></div>
         </details>
         <details>
           <summary>When does it launch?</summary>
-          <div class="answer"><p>January 2027. Join the waitlist and you'll get one email on launch day with links to the App Store and Google Play.</p></div>
+          <div class="answer"><p>January 2027. The waitlist gets the store links on launch day.</p></div>
         </details>
         <details>
           <summary>Does it replace WaniKani?</summary>
           <div class="answer">
-            <p>It can, if your goal is kanji. WaniKani teaches meanings and readings together with a large vocabulary course. 5-Minute Kanji focuses on remembering and writing the kanji themselves, within a fixed daily time.</p>
-            <p>Some people use both. Either way, you can import your WaniKani progress instead of starting over. <a href="wanikani/">Read the WaniKani comparison</a>.</p>
+            <ul class="ticks">
+              <li><b>WaniKani:</b> kanji, readings and a big vocabulary course</li>
+              <li><b>5-Minute Kanji:</b> remembering and writing kanji, in a fixed daily time</li>
+            </ul>
+            <p>Use one or both. Your WaniKani progress imports either way. <a href="wanikani/">Compare them</a></p>
           </div>
         </details>
         <details>
           <summary>What happens to my data?</summary>
-          <div class="answer"><p>Your study progress stays on your phone. There's no sign-in, and imported WaniKani tokens and Anki files are read on your device and never sent to us. The app uses anonymous analytics and crash reports to improve. The <a href="legal/privacy.html">privacy policy</a> lists everything.</p></div>
+          <div class="answer">
+            <ul class="ticks">
+              <li>Your progress stays on your phone</li>
+              <li>Imports are read on your device, never sent to us</li>
+              <li>Only anonymous usage stats and crash reports are collected</li>
+            </ul>
+            <p>Details in the <a href="legal/privacy.html">privacy policy</a>.</p>
+          </div>
         </details>
         <details>
           <summary>Is it free?</summary>
-          <div class="answer"><p>The first 40 kanji are free with every feature. After that it's $6.99 a month or $59.99 once for lifetime access.</p></div>
+          <div class="answer"><p>The first 40 kanji are. Then $6.99 a month or $59.99 once.</p></div>
         </details>
       </div>
     </div>
@@ -258,7 +278,7 @@
       <div class="big-kanji jp" aria-hidden="true">続</div>
       <div>
         <h2 id="closing">Hear when it launches</h2>
-        <p>続 means continue. That's the whole idea: a little every day, for as long as it takes.</p>
+        <p>続 means continue. A little every day.</p>
         <form class="waitlist" data-waitlist method="post" novalidate>
           <div class="waitlist-row">
             <input type="email" name="email_address" placeholder="you@example.com" autocomplete="email" required aria-label="Email address">
@@ -266,7 +286,7 @@
             <input type="hidden" name="fields[ref]">
             <button class="btn" type="submit">Join the waitlist</button>
           </div>
-          <p class="waitlist-note">One email at launch, plus the occasional update. Unsubscribe any time.</p>
+          <p class="waitlist-note">One email at launch. Unsubscribe any time.</p>
           <p class="waitlist-status" role="status" aria-live="polite"></p>
         </form>
       </div>

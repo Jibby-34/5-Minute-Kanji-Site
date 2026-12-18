@@ -34,7 +34,11 @@
   <section class="page-hero">
     <div class="wrap">
       <h1>Your Anki kanji progress, without the deck to maintain</h1>
-      <p class="lede">Import the kanji cards you've already reviewed in Anki. 5-Minute Kanji brings the curriculum, the writing practice and the daily time limit, so there's nothing left to configure.</p>
+      <ul class="ticks lede-list">
+        <li>Import the kanji cards you've already reviewed</li>
+        <li>Curriculum and writing practice built in</li>
+        <li>A fixed daily time, nothing to configure</li>
+      </ul>
       <form class="waitlist" id="join" data-waitlist method="post" novalidate>
         <div class="waitlist-row">
           <input type="email" name="email_address" placeholder="you@example.com" autocomplete="email" required aria-label="Email address">
@@ -42,7 +46,7 @@
           <input type="hidden" name="fields[ref]">
           <button class="btn" type="submit">Join the waitlist</button>
         </div>
-        <p class="waitlist-note">One email when the app launches in January, plus the occasional update. No spam.</p>
+        <p class="waitlist-note">Launching January 2027. One email at launch, no spam.</p>
         <p class="waitlist-status" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -52,17 +56,17 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="compare">An honest comparison</h2>
-        <p>Anki can do almost anything. 5-Minute Kanji does one thing, and sets it up for you.</p>
+        <p>Anki does anything. This does kanji, set up for you.</p>
       </div>
       <div class="compare-wrap">
         <table class="compare">
           <thead><tr><th scope="col"></th><th scope="col">Anki</th><th scope="col">5-Minute Kanji</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Content</th><td>Find, download or build a kanji deck yourself</td><td>2,220 JLPT kanji with mnemonics, readings and common words, already ordered</td></tr>
-            <tr><th scope="row">Writing practice</th><td>Possible with custom card templates or add-ons</td><td>Built in: you draw every kanji you review</td></tr>
-            <tr><th scope="row">Daily workload</th><td>Set by new-card limits and whatever is due</td><td>A fixed time you choose, from 5 to 20 minutes</td></tr>
-            <tr><th scope="row">After missing days</th><td>Due cards pile up; you adjust limits or catch up</td><td>Same session length; the most valuable reviews go first</td></tr>
-            <tr><th scope="row">Scope</th><td>Any subject, any media</td><td>Kanji only</td></tr>
+            <tr><th scope="row">Content</th><td>Find or build a deck</td><td>2,220 kanji, ready to go</td></tr>
+            <tr><th scope="row">Writing practice</th><td>Templates or add-ons</td><td>Built in</td></tr>
+            <tr><th scope="row">Daily workload</th><td>Card limits plus whatever is due</td><td>5 to 20 minutes, your choice</td></tr>
+            <tr><th scope="row">After a break</th><td>Cards pile up</td><td>Same session length</td></tr>
+            <tr><th scope="row">Scope</th><td>Any subject</td><td>Kanji only</td></tr>
           </tbody>
         </table>
       </div>
@@ -72,21 +76,20 @@
   <section class="section" aria-labelledby="fair">
     <div class="wrap two-col">
       <div>
-        <h3 id="fair">Where Anki is the better tool</h3>
-        <ul>
-          <li>You want full control over cards, fields and scheduling, including FSRS settings.</li>
-          <li>You study vocabulary, sentences, audio or other subjects in the same place.</li>
-          <li>You rely on community decks or add-ons.</li>
+        <h3 id="fair">Stick with Anki for</h3>
+        <ul class="ticks">
+          <li>Full control over cards and FSRS</li>
+          <li>Vocabulary, sentences and audio</li>
+          <li>Community decks and add-ons</li>
         </ul>
       </div>
       <div>
-        <h3>Where 5-Minute Kanji fits</h3>
-        <ul>
-          <li>You'd rather not maintain your own kanji deck.</li>
-          <li>You want to practise writing without building templates.</li>
-          <li>Your reviews keep outgrowing the time you have.</li>
+        <h3>Try 5-Minute Kanji if</h3>
+        <ul class="ticks">
+          <li>You're tired of maintaining a kanji deck</li>
+          <li>You want writing practice without templates</li>
+          <li>Your reviews outgrow your time</li>
         </ul>
-        <p style="margin-top:1rem">Keep Anki for vocabulary and sentences if it works for you. The import only takes your kanji.</p>
       </div>
     </div>
   </section>
@@ -95,35 +98,15 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="import">How the import works</h2>
-        <p>Your Anki collection is read on your phone. Nothing is uploaded.</p>
+        <p>Read on your phone. Nothing is uploaded.</p>
       </div>
       <ol class="steps">
-        <li>
-          <div>
-            <h3>Export from Anki with scheduling included</h3>
-            <p>On desktop Anki, use File, then Export. Choose an Anki Deck Package (<code>.apkg</code>) for one deck or an Anki Collection Package (<code>.colpkg</code>) for everything, and tick Include scheduling information.</p>
-          </div>
-        </li>
-        <li>
-          <div>
-            <h3>Choose the file in the app</h3>
-            <p>In 5-Minute Kanji, go to Import progress, choose Anki and pick the file. Then choose which decks to read.</p>
-          </div>
-        </li>
-        <li>
-          <div>
-            <h3>Check what matched</h3>
-            <p>The importer finds single-kanji cards that match the curriculum and shows you what it found before saving.</p>
-          </div>
-        </li>
-        <li>
-          <div>
-            <h3>Carry on from your current intervals</h3>
-            <p>Each matched kanji keeps its review progress and interval, so you won't see well-known kanji again too soon.</p>
-          </div>
-        </li>
+        <li><div><h3>Export from desktop Anki</h3><p>File, then Export: <code>.apkg</code> or <code>.colpkg</code>, with scheduling included.</p></div></li>
+        <li><div><h3>Choose the file in the app</h3><p>Import progress, then Anki. Pick which decks to read.</p></div></li>
+        <li><div><h3>Check the matches</h3><p>See which kanji cards come across before saving.</p></div></li>
+        <li><div><h3>Keep your intervals</h3><p>Known kanji stay spaced out.</p></div></li>
       </ol>
-      <p class="fine" style="max-width:42rem;margin-top:2rem">Vocabulary and sentence cards are skipped, even when they contain kanji. 5-Minute Kanji tracks individual kanji only.</p>
+      <p class="fine" style="margin-top:2rem">Vocabulary and sentence cards are skipped.</p>
     </div>
   </section>
 </main>
