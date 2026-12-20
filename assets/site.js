@@ -31,7 +31,7 @@ const KIT_FORM_ID = "10350727"; // Kit embed uid 6c2d7167f0
         return;
       }
       if (!KIT_FORM_ID) {
-        say("The waitlist isn't connected yet. Email blinklabsapps@gmail.com and we'll add you.", "error");
+        say("The waitlist isn't connected yet. Email fiveminutekanji@gmail.com and we'll add you.", "error");
         return;
       }
       button.disabled = true;
@@ -196,14 +196,13 @@ document.querySelectorAll("[data-pad]").forEach((svg) => {
 (function queue() {
   const root = document.querySelector("[data-queue]");
   if (!root) return;
-  const total = 140, picks = 40, fresh = 5;
+  const total = 140, picks = 40;
   // Deterministic scatter: the scheduler picks by value, not by age.
   let seed = 7;
   const rand = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
   const chosen = new Set();
   while (chosen.size < picks) chosen.add(Math.floor(Math.pow(rand(), 1.6) * total));
   const frag = document.createDocumentFragment();
-  for (let i = 0; i < fresh; i++) { const d = document.createElement("i"); d.className = "fresh"; frag.append(d); }
   for (let i = 0; i < total; i++) {
     const d = document.createElement("i");
     if (chosen.has(i)) d.className = "pick";

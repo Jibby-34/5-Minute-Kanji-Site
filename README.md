@@ -43,6 +43,7 @@ both on the custom domain and on `*.github.io/<repo>/`.
 
 Replace each `<form class="waitlist" …>` (hero, closing band, WaniKani and Anki
 pages) with App Store and Google Play badges, and update the launch FAQ answers.
+Update `llms.txt` too: it says the app is not out yet, and repeats the prices.
 
 ## Credits
 

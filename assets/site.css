@@ -288,12 +288,10 @@ p:last-child { margin-bottom: 0; }
 .queue { display: grid; grid-template-columns: repeat(auto-fill, minmax(12px, 1fr)); gap: 5px; margin: 1rem 0 1.1rem; }
 .queue i { aspect-ratio: 1; border-radius: 3px; border: 1.5px solid var(--hairline); }
 .queue i.pick { background: var(--indigo); border-color: var(--indigo); }
-.queue i.fresh { background: var(--indigo-soft); border-color: var(--indigo-soft); }
 .queue-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; font-size: 0.9rem; }
 .queue-legend span { display: inline-flex; align-items: center; gap: 0.45rem; }
 .queue-legend span::before { content: ""; width: 10px; height: 10px; border-radius: 2px; border: 1.5px solid var(--hairline); }
 .queue-legend .l-pick::before { background: var(--indigo); border-color: var(--indigo); }
-.queue-legend .l-fresh::before { background: var(--indigo-soft); border-color: var(--indigo-soft); }
 .panel-title { font-weight: 800; color: var(--ink); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .panel-title small { font-weight: 600; color: var(--muted); font-size: 0.9rem; }
 

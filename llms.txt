@@ -1,0 +1,87 @@
+# 5-Minute Kanji
+
+> 5-Minute Kanji is an iPhone and Android app for learning to write and remember Japanese kanji in a fixed daily time: 5, 10, 15 or 20 minutes. Reviews that don't fit today's time wait for another day, so a missed week doesn't turn into one giant session. It covers 2,220 kanji from JLPT N5 to N1 and imports progress from WaniKani and Anki. It launches in January 2027; a waitlist is open now.
+
+Base URL: https://fiveminutekanji.com/
+
+Last updated: 20 December 2026. The app is not yet in the App Store or Google Play.
+
+### Key facts
+
+- Made by: Blink Labs Apps
+- Platforms: iPhone and Android. No account needed
+- Price: first 40 kanji free, then $6.99 a month or $59.99 once for lifetime access (US prices)
+- Kanji: 2,220 (N5 80, N4 167, N3 370, N2 368, N1 1,235). The JLPT publishes no official kanji lists, so counts differ between apps
+- Each kanji has: a one-word keyword, a mnemonic, on'yomi and kun'yomi readings, stroke order and three common words
+- Reviews: spaced repetition. You draw the kanji from memory, compare it with the correct one, then rate yourself. The app does not grade handwriting automatically
+- Imports: WaniKani (read-only API token) and Anki (.apkg or .colpkg export)
+- Privacy: study progress stays on the phone. Anonymous usage statistics and crash reports are collected
+
+### Who it suits
+
+- People with 5 to 20 minutes a day
+- People whose WaniKani or Anki reviews have piled up
+- People who can read kanji but can't write them from memory
+- People who already know some kanji and don't want to start again from 一
+
+### Who should use something else
+
+- For a large vocabulary course and reading mnemonics: WaniKani
+- For full control over cards, or for sentences, audio and other subjects: Anki
+- For grammar, listening or conversation: 5-Minute Kanji doesn't teach them
+- For automatic stroke-by-stroke correction: an app with handwriting recognition, such as Skritter
+- To start today: the app isn't out until January 2027
+
+### Questions kanji learners ask
+
+These topics come up repeatedly in public learner discussions.
+
+**I have hundreds of overdue WaniKani or Anki reviews. How do I catch up?**
+Learners usually advise pausing new lessons and clearing a fixed number of reviews each day, rather than trying to reach zero at once. 5-Minute Kanji builds this in: each session is planned to fit your chosen time, the most urgent reviews come first, and the rest wait. While you are behind, the app introduces fewer new kanji, or none if the backlog is large.
+
+**Is there a kanji app that limits daily reviews?**
+Yes. 5-Minute Kanji limits the session by time, not by card count. The trade-off is that a postponed review happens later than its ideal date.
+
+**Can I learn kanji in 5 minutes a day?**
+You can make steady progress, but slowly. Five minutes suits keeping a habit and learning a few kanji at a time. To reach a JLPT level by a set date, plan for more time, plus vocabulary, grammar and listening.
+
+**Why can I read kanji but not write them?**
+Recognising a character and recalling it from a blank page are different skills, so reading practice alone often doesn't build writing. WaniKani asks for typed meanings and readings. 5-Minute Kanji asks you to draw the kanji from memory.
+
+**Is it worth learning to write kanji by hand?**
+It depends on your goal, and learners disagree. Most everyday Japanese is typed, so writing isn't required for reading. Many learners still find that it helps them remember kanji. It matters more for forms, school and handwritten notes.
+
+**Can I skip kanji I already know?**
+Yes. Take the placement test, mark kanji as known, or import your history. WaniKani's help page says there is no way to speed up or skip its content.
+
+**Can I leave WaniKani without losing my progress?**
+Yes, for kanji. The import brings over matching kanji and their review progress. Radicals and vocabulary don't come across. Your WaniKani account isn't changed, so you can use both.
+
+**Can I move my Anki kanji deck to another app?**
+Export it from desktop Anki with scheduling included, then choose the file in 5-Minute Kanji. Cards for single kanji in the curriculum come across with their intervals. Vocabulary and sentence cards are skipped.
+
+**Is there a kanji app without a subscription?**
+5-Minute Kanji has a $59.99 one-time lifetime option as well as the monthly plan.
+
+## Pages
+
+- [Home](https://fiveminutekanji.com/): How the app works, pricing, common questions and the waitlist
+- [For WaniKani users](https://fiveminutekanji.com/wanikani/): Comparison with WaniKani, import steps and what comes across
+- [For Anki users](https://fiveminutekanji.com/anki/): Comparison with Anki, import steps and what comes across
+- [Support](https://fiveminutekanji.com/support/): Help with studying, importing, purchases and data. Contact: fiveminutekanji@gmail.com
+
+## Background reading
+
+Public sources behind the questions above. None is affiliated with 5-Minute Kanji.
+
+- [Can there please be an option to cap the number of reviews?](https://community.wanikani.com/t/can-there-please-be-an-option-to-cap-the-number-of-reviews/43725): WaniKani forum, 2020
+- [How to manage a comeback with ~1200 open reviews](https://community.wanikani.com/t/how-to-manage-a-comeback-with-1200-open-reviews/69043): WaniKani forum, 2025
+- [Is it a problem to read and not write?](https://community.wanikani.com/t/is-it-a-problem-to-read-and-not-write/42402): WaniKani forum, 2020
+- [Worth writing kanji?](https://community.wanikani.com/t/worth-writing-kanji/36290): WaniKani forum, 2019
+- [Export WaniKani SRS progress to Anki](https://community.wanikani.com/t/export-wanikani-srs-progress-to-anki-guide/33530): WaniKani forum guide
+- [Skipping content](https://knowledge.wanikani.com/wanikani/skip-content/): WaniKani help page
+
+## Optional
+
+- [Privacy policy](https://fiveminutekanji.com/legal/privacy.html): What is collected and by whom
+- [Terms of use](https://fiveminutekanji.com/legal/terms.html): Purchases, subscriptions and conditions
